@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pip install -r requirements.txt --quiet)",
+      "Bash(python -m pip install -r requirements.txt --user --quiet)",
+      "Bash(python -c \"import psutil, win32gui, rich; print\\('all deps OK'\\)\")",
+      "Bash(python -c \"import psutil; print\\('psutil', psutil.__version__\\)\")",
+      "Bash(python -c \"import rich; print\\('rich ok'\\)\")",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(schtasks /query /fo LIST)",
+      "Bash(cmd.exe /c \"schtasks /query /fo LIST 2>&1\")",
+      "Bash(cmd.exe *)",
+      "PowerShell(schtasks *)"
+    ]
+  }
+}

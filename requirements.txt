@@ -1,0 +1,5 @@
+psutil>=5.9.0
+rich>=13.0.0
+
+# Windows only — enables Chrome URL tracking (optional, falls back to window title without it)
+# uiautomation>=2.0.18
